@@ -1,0 +1,11 @@
+{
+  "id": "group.lamp",
+  "key": "1mtcfer6tcf",
+  "quality": "final",
+  "rank": 2,
+  "lightmap": {
+    "w": 2048,
+    "h": 1020
+  },
+  "cells": 1
+}

@@ -1,0 +1,11 @@
+{
+  "id": "exit.door.main",
+  "key": "1sful2pbgy3",
+  "quality": "final",
+  "rank": 2,
+  "lightmap": {
+    "w": 256,
+    "h": 228
+  },
+  "cells": 1
+}

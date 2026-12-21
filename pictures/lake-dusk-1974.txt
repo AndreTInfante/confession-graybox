@@ -1,0 +1,12 @@
+lake-dusk-1974.jpg: the cover picture of the magazine lying on the living-room floor.
+
+"View to the southwest from the Green Mountain forestry road in southern
+Kitsap County, showing Lake William Symington...", October 1974.
+Photograph for the Environmental Protection Agency's DOCUMERICA project.
+U.S. National Archives and Records Administration, 557000.
+
+Licence: public domain (a work of the United States federal government).
+Source: https://commons.wikimedia.org/wiki/File:VIEW_TO_THE_SOUTHWEST_FROM_THE_GREEN_MOUNTAIN_FORESTRY_ROAD_IN_SOUTHERN_KITSAP_COUNTY,_SHOWING_LAKE_WILLIAM_SYMINGTON..._-_NARA_-_557000.jpg
+
+Changes: the black film border trimmed, a little of each side cut away to
+the cover's proportions, scaled to 600 pixels wide.

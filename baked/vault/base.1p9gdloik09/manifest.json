@@ -1,0 +1,11 @@
+{
+  "id": "base",
+  "key": "1p9gdloik09",
+  "quality": "final",
+  "rank": 2,
+  "lightmap": {
+    "w": 512,
+    "h": 204
+  },
+  "cells": 1
+}

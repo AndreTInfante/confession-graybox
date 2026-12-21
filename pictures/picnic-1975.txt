@@ -1,0 +1,10 @@
+picnic-1975.jpg: the snapshot in the photo frame on the living-room bookcase.
+
+"A family enjoys a picnic beside the Buena Vista Lagoon", June 1975.
+Photograph by Charles O'Rear for the Environmental Protection Agency's
+DOCUMERICA project. U.S. National Archives and Records Administration, 557488.
+
+Licence: public domain (a work of the United States federal government).
+Source: https://commons.wikimedia.org/wiki/File:Family_picnic_Buena_Vista_Lagoon-557488.jpg
+
+Changes: the black film border trimmed, scaled to 600 pixels wide.
