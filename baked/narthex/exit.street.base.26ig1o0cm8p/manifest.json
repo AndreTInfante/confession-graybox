@@ -1,0 +1,11 @@
+{
+  "id": "exit.street.base",
+  "key": "26ig1o0cm8p",
+  "quality": "final",
+  "rank": 2,
+  "lightmap": {
+    "w": 256,
+    "h": 204
+  },
+  "cells": 1
+}
