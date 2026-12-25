@@ -1,11 +1,11 @@
 {
   "id": "exit.church.base",
-  "key": "2c93ln606cx",
+  "key": "1d7xy80ikzj",
   "quality": "preview",
   "rank": 1,
   "lightmap": {
-    "w": 1024,
-    "h": 1048
+    "w": 2048,
+    "h": 1600
   },
-  "cells": 5
+  "cells": 13
 }
