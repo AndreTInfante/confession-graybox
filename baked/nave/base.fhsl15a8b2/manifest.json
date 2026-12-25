@@ -1,0 +1,11 @@
+{
+  "id": "base",
+  "key": "fhsl15a8b2",
+  "quality": "preview",
+  "rank": 1,
+  "lightmap": {
+    "w": 2048,
+    "h": 1252
+  },
+  "cells": 9
+}
