@@ -1,0 +1,11 @@
+{
+  "id": "exit.east.base",
+  "key": "h2lgb83vgu",
+  "quality": "final",
+  "rank": 2,
+  "lightmap": {
+    "w": 1024,
+    "h": 564
+  },
+  "cells": 1
+}

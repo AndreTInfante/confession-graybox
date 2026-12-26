@@ -1,0 +1,11 @@
+{
+  "id": "exit.w.lamp",
+  "key": "19h8n8co2t0",
+  "quality": "final",
+  "rank": 2,
+  "lightmap": {
+    "w": 1024,
+    "h": 560
+  },
+  "cells": 1
+}

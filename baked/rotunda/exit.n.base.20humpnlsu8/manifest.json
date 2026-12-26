@@ -1,0 +1,11 @@
+{
+  "id": "exit.n.base",
+  "key": "20humpnlsu8",
+  "quality": "final",
+  "rank": 2,
+  "lightmap": {
+    "w": 1024,
+    "h": 560
+  },
+  "cells": 1
+}

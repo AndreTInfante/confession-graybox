@@ -1,0 +1,11 @@
+{
+  "id": "exit.se.base",
+  "key": "u08cphjijk",
+  "quality": "final",
+  "rank": 2,
+  "lightmap": {
+    "w": 1024,
+    "h": 560
+  },
+  "cells": 1
+}
