@@ -1,0 +1,11 @@
+{
+  "id": "exit.door.base",
+  "key": "13vogrq2fw5",
+  "quality": "final",
+  "rank": 2,
+  "lightmap": {
+    "w": 1024,
+    "h": 304
+  },
+  "cells": 1
+}
